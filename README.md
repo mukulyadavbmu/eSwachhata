@@ -65,7 +65,7 @@ The Firebase configuration file is included as `app/google-services.json`. For y
 ### Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/mukulyadavbmu/eSwachhata
 cd eSwachta-Mobile-Application-main
 ```
 
